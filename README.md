@@ -146,3 +146,6 @@ Delete your copy (**Settings → General → Delete this repository**) and its i
 python lab/tools/generate_data.py
 ```
 Pure Python, no dependency, deterministic: you always get the same files (and the same answers to the challenges).
+
+Test CI
+git add .
